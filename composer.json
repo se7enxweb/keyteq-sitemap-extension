@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/keyteq-sitemap-extension",
+    "description": "Small extension that will respond to /sitemap.xml",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/keyteq-sitemap-extension",
+    "authors": [
+        {
+            "name": "Keyteq",
+            "homepage": "https://github.com/Keyteq",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/keyteq-sitemap-extension/issues",
+        "source": "https://github.com/se7enxweb/keyteq-sitemap-extension"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "approved" },
+        "installer-name": "keyteq-sitemap-extension",
+        "exponential-extension-name": "keyteq-sitemap-extension",
+        "ezpublish-legacy-extension-name": "keyteq-sitemap-extension"
+    }
+}

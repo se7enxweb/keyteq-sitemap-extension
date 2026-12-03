@@ -8,3 +8,5 @@
 ## Dependencies
 
 * [ezote](https://github.com/keyteqlabs/ezote)
+
+**Official status:** Officially Approved for Exponential 6.
